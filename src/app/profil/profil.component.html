@@ -1,0 +1,16 @@
+  <div class="relative" *ngFor="let badge of badges">
+<div style="opacity: 1; transform: none;" class="flex flex-wrap justify-center relative rounded-[10px] bg-[#0e1735] my-[2vh] py-[1vh] pt-[1.5vh] gap-2 justify-items-center">
+  <div class="relative" *ngFor="let badge of badges">
+    <div class="relative inline-flex justify-center items-center w-[40px] h-[40px] mr-[7px] rounded-[5px] border-[2px] shadow-[0_5px_5px_rgba(0,0,0,0.2),_inset_0_2px_2px_rgba(0,0,0,0.2)] bg-[#1e4262] border-[#e3be70]"
+      style="transform: none;">
+      <div
+        class=" absolute -top-[8px] -right-[8px] w-[18px] h-[18px] rounded-full text-white text-sm leading-[2vh] px-2 border-[inherit] bg-[inherit] shadow-[0_5px_5px_#0003,inset_0_2px_2px_#0003] [text-shadow:0_2px_2px_#0003] ">
+        {{ badge.achievement_id }}
+      </div>
+      <img
+        [src]="badge.url"
+        [alt]="badge.description">
+    </div>
+    <!-- Tu peux aussi afficher d'autres infos ici si besoin -->
+  </div>
+</div>
