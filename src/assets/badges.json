@@ -9,11 +9,11 @@
   },
   {
     "achievement_id": 2,
-    "cle_interne": "hunter_wolves",
+    "cle_interne": "good_shot",
     "description": "aliens tués en tireur d'élite",
     "niveaux_feminin": "Niveau 1 : « Petite gâchette » (2 occurrences)  |  Niveau 2 : « Bon viseur » (10 occurrences)  |  Niveau 3 : « Chassou en Or » (40 occurrences)  |  Niveau 4 : « Tireur d'élite » (100 occurrences)  |  Niveau 5 : « Hitwoman » (200 occurrences)",
     "niveaux_masculin": "Niveau 1 : « Petite gâchette » (2 occurrences)  |  Niveau 2 : « Bon viseur » (10 occurrences)  |  Niveau 3 : « Chassou en Or » (40 occurrences)  |  Niveau 4 : « Tireur d'élite » (100 occurrences)  |  Niveau 5 : « Hitman » (200 occurrences)",
-    "url": "assets/img/hunter_wolves.png"
+    "url": "assets/img/good_shot.png"
   },
   {
     "achievement_id": 3,
@@ -41,11 +41,11 @@
   },
   {
     "achievement_id": 6,
-    "cle_interne": "hunter_innocents",
+    "cle_interne": "bad_shot",
     "description": "innocents tués en tireur d'élite",
     "niveaux_feminin": "Niveau 1 : « C'est pas moi, j'ai rien fait ! » (2 occurrences)  |  Niveau 2 : « Erreurs de Jeunesse » (10 occurrences)  |  Niveau 3 : « Borgne » (25 occurrences)  |  Niveau 4 : « Nous avons affaire à une serial killeuse » (70 occurrences)  |  Niveau 5 : « > Visez Ici < » (150 occurrences)",
     "niveaux_masculin": "Niveau 1 : « C'est pas moi, j'ai rien fait ! » (2 occurrences)  |  Niveau 2 : « Erreurs de Jeunesse » (10 occurrences)  |  Niveau 3 : « Borgne » (25 occurrences)  |  Niveau 4 : « Nous avons affaire à un serial killer » (70 occurrences)  |  Niveau 5 : « > Visez Ici < » (150 occurrences)",
-    "url": "assets/img/hunter_innocents.png"
+    "url": "assets/img/bad_shot.png"
   },
   {
     "achievement_id": 7,

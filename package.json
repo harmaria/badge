@@ -20,6 +20,7 @@
     "@angular/router": "^20.3.0",
     "@types/node": "^18.19.124",
     "bootstrap": "^5.3.8",
+    "ngx-bootstrap": "^20.0.2",
     "rxjs": "~7.5.0",
     "tslib": "^2.3.0",
     "typescript": "^5.8.3",
