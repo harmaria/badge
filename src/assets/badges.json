@@ -65,11 +65,11 @@
   },
   {
     "achievement_id": 9,
-    "cle_interne": "mentees",
+    "cle_interne": "mentors",
     "description": "filleuls",
     "niveaux_feminin": "Niveau 1 : « Jeune Marraine » (2 occurrences)  |  Niveau 2 : « Coach » (15 occurrences)  |  Niveau 3 : « Courtisane » (75 occurrences)  |  Niveau 4 : « Recruteuse Hors Pair » (150 occurrences)  |  Niveau 5 : « Al Capona, la Marraine » (300 occurrences)",
     "niveaux_masculin": "Niveau 1 : « Jeune Parrain » (2 occurrences)  |  Niveau 2 : « Coach » (15 occurrences)  |  Niveau 3 : « Courtisan » (75 occurrences)  |  Niveau 4 : « Recruteur Hors Pair » (150 occurrences)  |  Niveau 5 : « Al Capone, le Parrain » (300 occurrences)",
-    "url": "assets/img/mentees.png"
+    "url": "assets/img/mentors.png"
   },
   {
     "achievement_id": 10,
@@ -185,19 +185,19 @@
   },
   {
     "achievement_id": 24,
-    "cle_interne": "lonelyAlien_wins",
+    "cle_interne": "lonely_alien_wins",
     "description": "parties gagnées en Alien Solitaire",
     "niveaux_feminin": "Niveau 1 : « Dent pour Dent » (5 occurrences)  |  Niveau 2 : « Habitué des fratricides » (15 occurrences)  |  Niveau 3 : « Wolf Woman » (30 occurrences)  |  Niveau 4 : « Tueuse en série » (50 occurrences)  |  Niveau 5 : « Greg la Maudite » (100 occurrences)",
     "niveaux_masculin": "Niveau 1 : « Dent pour Dent » (5 occurrences)  |  Niveau 2 : « Habitué des fratricides » (15 occurrences)  |  Niveau 3 : « Wolf Man » (30 occurrences)  |  Niveau 4 : « Tueur en série » (50 occurrences)  |  Niveau 5 : « Greg le Maudit » (100 occurrences)",
-    "url": "assets/img/lonelyAlien_wins.png"
+    "url": "assets/img/lonely_alien_wins.png"
   },
   {
     "achievement_id": 25,
-    "cle_interne": "masterOfWaves_wins",
+    "cle_interne": "weave_wins",
     "description": "parties gagnées en Maître des Ondes",
     "niveaux_feminin": "Niveau 1 : « Charmeuse du Dimanche » (2 occurrences)  |  Niveau 2 : « Saltimbanque » (5 occurrences)  |  Niveau 3 : « La Musicienne » (10 occurrences)  |  Niveau 4 : « L'Ensorceleuse » (25 occurrences)  |  Niveau 5 : « Rattenfänger » (75 occurrences)",
     "niveaux_masculin": "Niveau 1 : « Charmeur du Dimanche » (2 occurrences)  |  Niveau 2 : « Saltimbanque » (5 occurrences)  |  Niveau 3 : « Le Musicien » (10 occurrences)  |  Niveau 4 : « L'Ensorceleur » (25 occurrences)  |  Niveau 5 : « Rattenfänger » (75 occurrences)",
-    "url": "assets/img/masterOfWaves_wins.png"
+    "url": "assets/img/weave_wins.png"
   },
   {
     "achievement_id": 26,
@@ -217,11 +217,11 @@
   },
   {
     "achievement_id": 28,
-    "cle_interne": "game_staff",
+    "cle_interne": "mod_staff",
     "description": "participe au bon fonctionnement du site",
     "niveaux_feminin": "Niveau 1 : « Membre de l'équipe du site » (0 occurrences)",
     "niveaux_masculin": "Niveau 1 : « Membre de l'équipe du site » (0 occurrences)",
-    "url": "assets/img/game_staff.png"
+    "url": "assets/img/mod_staff.png"
   },
   {
     "achievement_id": 29,
@@ -257,11 +257,11 @@
   },
   {
     "achievement_id": 33,
-    "cle_interne": "cursed_wolves",
+    "cle_interne": "cursed_aliens",
     "description": "aliens maudits en tant que Corbeau",
     "niveaux_feminin": "Niveau 1 : « Oiseau qui a du flair » (2 occurrences)  |  Niveau 2 : « Gardienne de nuit » (10 occurrences)  |  Niveau 3 : « Manipulatrice volante » (25 occurrences)  |  Niveau 4 : « Porteuse de la malédiction » (50 occurrences)  |  Niveau 5 : « Terreur volante des Loups Garous » (100 occurrences)",
     "niveaux_masculin": "Niveau 1 : « Oiseau qui a du flair » (2 occurrences)  |  Niveau 2 : « Garde de nuit » (10 occurrences)  |  Niveau 3 : « Manipulateur volant » (25 occurrences)  |  Niveau 4 : « Porteur de la malédiction » (50 occurrences)  |  Niveau 5 : « Terreur volante des Loups Garous » (100 occurrences)",
-    "url": "assets/img/cursed_wolves.png"
+    "url": "assets/img/cursed_aliens.png"
   },
   {
     "achievement_id": 34,
@@ -305,11 +305,11 @@
   },
   {
     "achievement_id": 39,
-    "cle_interne": "loyal_games",
-    "description": "parties jouées en Membre Loyal",
+    "cle_interne": "astro_games",
+    "description": "parties jouées en Membre d'équipage",
     "niveaux_feminin": "Niveau 1 : « Fermière » (30 occurrences)  |  Niveau 2 : « Laboureuse de champs fleuris » (50 occurrences)  |  Niveau 3 : « Experte de la bêche » (200 occurrences)  |  Niveau 4 : « Personnage plus qu'ordinaire » (600 occurrences)  |  Niveau 5 : « Spécialiste des arguments tranchants » (2000 occurrences)",
     "niveaux_masculin": "Niveau 1 : « Fermier » (30 occurrences)  |  Niveau 2 : « Laboureur de champs fleuris » (50 occurrences)  |  Niveau 3 : « Expert de la bêche » (200 occurrences)  |  Niveau 4 : « Personnage plus qu'ordinaire » (600 occurrences)  |  Niveau 5 : « Spécialiste des arguments tranchants » (2000 occurrences)",
-    "url": "assets/img/loyal_games.png"
+    "url": "assets/img/astro_games.png"
   },
   {
     "achievement_id": 40,
@@ -353,11 +353,11 @@
   },
   {
     "achievement_id": 45,
-    "cle_interne": "village_idiot",
+    "cle_interne": "joker_saved",
     "description": "graciements du village en tant que bouffon galactique",
     "niveaux_feminin": "Niveau 1 : « Brave astronaute » (2 occurrences)  |  Niveau 2 : « Ignorée de tous » (5 occurrences)  |  Niveau 3 : « Inspiratrice de pitié » (15 occurrences)  |  Niveau 4 : « Ne craint pas a station » (40 occurrences)  |  Niveau 5 : « Ultime bafouilleuse » (100 occurrences)",
     "niveaux_masculin": "Niveau 1 : « Brave astronaute » (2 occurrences)  |  Niveau 2 : « Ignoré de tous » (5 occurrences)  |  Niveau 3 : « Inspirateur de pitié » (15 occurrences)  |  Niveau 4 : « Ne craint pas la station » (40 occurrences)  |  Niveau 5 : « Ultime bafouilleur » (100 occurrences)",
-    "url": "assets/img/village_idiot.png"
+    "url": "assets/img/joker_saved.png"
   },
   {
     "achievement_id": 46,
@@ -545,11 +545,11 @@
   },
   {
     "achievement_id": 69,
-    "cle_interne": "knight_wolves",
-    "description": "aliens contaminés en tant que Chevalier à l'épée rouillée",
+    "cle_interne": "fallen_guard",
+    "description": "aliens génomes modifiés en tant que Sentinelle déchu",
     "niveaux_feminin": "Niveau 1 : « Ecuyère » (5 occurrences)  |  Niveau 2 : « Sans peur et sans reproche » (10 occurrences)  |  Niveau 3 : « A cœur vaillant, rien d'impossible » (25 occurrences)  |  Niveau 4 : « Détentrice d'Excalibur » (50 occurrences)  |  Niveau 5 : « Que trépasse si je faiblis ! » (100 occurrences)",
     "niveaux_masculin": "Niveau 1 : « Ecuyer » (5 occurrences)  |  Niveau 2 : « Sans peur et sans reproche » (10 occurrences)  |  Niveau 3 : « A cœur vaillant, rien d'impossible » (25 occurrences)  |  Niveau 4 : « Détenteur d'Excalibur » (50 occurrences)  |  Niveau 5 : « Que trépasse si je faiblis ! » (100 occurrences)",
-    "url": "assets/img/knight_wolves.png"
+    "url": "assets/img/fallen_guard.png"
   },
   {
     "achievement_id": 70,
@@ -561,27 +561,27 @@
   },
   {
     "achievement_id": 71,
-    "cle_interne": "wolfdog_wins",
+    "cle_interne": "young_alien_wins",
     "description": "victoires en tant que Chien-Loup",
     "niveaux_feminin": "Niveau 1 : « Indécise » (5 occurrences)  |  Niveau 2 : « Limière » (10 occurrences)  |  Niveau 3 : « Je fais toujours le bon choix » (25 occurrences)  |  Niveau 4 : « Fidèle jusqu'au bout » (50 occurrences)  |  Niveau 5 : « Du bon côté de la Force » (100 occurrences)",
     "niveaux_masculin": "Niveau 1 : « Indécis » (5 occurrences)  |  Niveau 2 : « Limier » (10 occurrences)  |  Niveau 3 : « Je fais toujours le bon choix » (25 occurrences)  |  Niveau 4 : « Fidèle jusqu'au bout » (50 occurrences)  |  Niveau 5 : « Du bon côté de la Force » (100 occurrences)",
-    "url": "assets/img/wolfdog_wins.png"
+    "url": "assets/img/young_aien_wins.png"
   },
   {
     "achievement_id": 72,
-    "cle_interne": "villager_pair",
-    "description": "parties jouées en tant que Villageois-Villageois",
+    "cle_interne": "loyal_games",
+    "description": "parties jouées en tant que Membre loyal",
     "niveaux_feminin": "Niveau 1 : « Mais vous voyez bien que je suis innocente ! » (5 occurrences)  |  Niveau 2 : « Suivez la guide » (10 occurrences)  |  Niveau 3 : « Pourquoi tu m'votes ? » (25 occurrences)  |  Niveau 4 : « La parfaite petite villageois » (50 occurrences)  |  Niveau 5 : « L'innocence incarnée » (100 occurrences)",
     "niveaux_masculin": "Niveau 1 : « Mais vous voyez bien que je suis innocent ! » (5 occurrences)  |  Niveau 2 : « Suivez le guide » (10 occurrences)  |  Niveau 3 : « Pourquoi tu m'votes ? » (25 occurrences)  |  Niveau 4 : « Le parfait petit villageois » (50 occurrences)  |  Niveau 5 : « L'innocence incarnée » (100 occurrences)",
-    "url": "assets/img/villager_pair.png"
+    "url": "assets/img/loyal_games.png"
   },
   {
     "achievement_id": 73,
-    "cle_interne": "village_daily",
+    "cle_interne": "daily_done",
     "description": "Quotidien du Village complétés",
     "niveaux_feminin": "Niveau 1 : « Quotidien 1 » (4 occurrences)  |  Niveau 2 : « Quotidien 2 » (12 occurrences)  |  Niveau 3 : « Quotidien 3 » (24 occurrences)  |  Niveau 4 : « Quotidien 4 » (48 occurrences)  |  Niveau 5 : « Quotidien 5 » (96 occurrences)",
     "niveaux_masculin": "Niveau 1 : « Quotidien 1 » (4 occurrences)  |  Niveau 2 : « Quotidien 2 » (12 occurrences)  |  Niveau 3 : « Quotidien 3 » (24 occurrences)  |  Niveau 4 : « Quotidien 4 » (48 occurrences)  |  Niveau 5 : « Quotidien 5 » (96 occurrences)",
-    "url": "assets/img/village_daily.png"
+    "url": "assets/img/daily_done.png"
   },
   {
     "achievement_id": 74,
@@ -593,11 +593,11 @@
   },
   {
     "achievement_id": 75,
-    "cle_interne": "mentees_ok",
+    "cle_interne": "mentors_ok",
     "description": "filleuls validés",
     "niveaux_feminin": "Niveau 1 : « 1 » (1 occurrences)  |  Niveau 2 : « 2 » (5 occurrences)  |  Niveau 3 : « 3 » (10 occurrences)  |  Niveau 4 : « 4 » (20 occurrences)  |  Niveau 5 : « 5 » (50 occurrences)",
     "niveaux_masculin": "Niveau 1 : « 1 » (1 occurrences)  |  Niveau 2 : « 2 » (5 occurrences)  |  Niveau 3 : « 3 » (10 occurrences)  |  Niveau 4 : « 4 » (20 occurrences)  |  Niveau 5 : « 5 » (50 occurrences)",
-    "url": "assets/img/mentees_ok.png"
+    "url": "assets/img/mentors_ok.png"
   },
   {
     "achievement_id": 76,
@@ -617,11 +617,11 @@
   },
   {
     "achievement_id": 79,
-    "cle_interne": "dumb_judge",
+    "cle_interne": "day_judge",
     "description": "jours relancés en tant que Juge Bègue",
     "niveaux_feminin": "Niveau 1 : « Si j'avais un marteau » (2 occurrences)  |  Niveau 2 : « Taper c'est rigolo » (10 occurrences)  |  Niveau 3 : « Et tu tapes tapes tapes » (50 occurrences)  |  Niveau 4 : « Adjuuuuugé ! » (100 occurrences)  |  Niveau 5 : « Grande Juge marteleuse » (200 occurrences)",
     "niveaux_masculin": "Niveau 1 : « Si j'avais un marteau » (2 occurrences)  |  Niveau 2 : « Taper c'est rigolo » (10 occurrences)  |  Niveau 3 : « Et tu tapes tapes tapes » (50 occurrences)  |  Niveau 4 : « Adjuuuuugé ! » (100 occurrences)  |  Niveau 5 : « Grand Juge marteleur » (200 occurrences)",
-    "url": "assets/img/dumb_judge.png"
+    "url": "assets/img/day_judge.png"
   },
   {
     "achievement_id": 80,
@@ -641,11 +641,11 @@
   },
   {
     "achievement_id": 82,
-    "cle_interne": "charmed_players",
+    "cle_interne": "controlled_player",
     "description": "joueurs charmés",
     "niveaux_feminin": "Niveau 1 : « Novice des ondes » (5 occurrences)  |  Niveau 2 : « Diffuseuse amatrice » (25 occurrences)  |  Niveau 3 : « Animatrice des airs » (75 occurrences)  |  Niveau 4 : « Présentatrice charismatique » (125 occurrences)  |  Niveau 5 : « Maîtresse des ondes » (250 occurrences)",
     "niveaux_masculin": "Niveau 1 : « Novice des ondes » (5 occurrences)  |  Niveau 2 : « Diffuseur amateur » (25 occurrences)  |  Niveau 3 : « Animateur des airs » (75 occurrences)  |  Niveau 4 : « Présentateur charismatique » (125 occurrences)  |  Niveau 5 : « Maître des ondes » (250 occurrences)",
-    "url": "assets/img/charmed_players.png"
+    "url": "assets/img/controlled_player.png"
   },
   {
     "achievement_id": 84,
@@ -697,11 +697,11 @@
   },
   {
     "achievement_id": 92,
-    "cle_interne": "puppet_moves",
-    "description": "nombre de manipulations en Marionnettiste",
+    "cle_interne": "hacker_moves",
+    "description": "nombre de manipulations en Hackers",
     "niveaux_feminin": "Niveau 1 : « Ventriloque » (5 occurrences)  |  Niveau 2 : « Le fil d'Ariane » (15 occurrences)  |  Niveau 3 : « Tais-toi et admire le spectacle ! » (40 occurrences)  |  Niveau 4 : « Ainsi font font font les petites marionnettes… » (100 occurrences)  |  Niveau 5 : « Mais qui tire les ficelles de tout cela ? » (200 occurrences)",
     "niveaux_masculin": "Niveau 1 : « Ventriloque » (5 occurrences)  |  Niveau 2 : « Le fil d'Ariane » (15 occurrences)  |  Niveau 3 : « Tais-toi et admire le spectacle ! » (40 occurrences)  |  Niveau 4 : « Ainsi font font font les petites marionnettes… » (100 occurrences)  |  Niveau 5 : « Mais qui tire les ficelles de tout cela ? » (200 occurrences)",
-    "url": "assets/img/puppet_moves.png"
+    "url": "assets/img/hacker_moves.png"
   },
   {
     "achievement_id": 96,
@@ -729,11 +729,11 @@
   },
   {
     "achievement_id": 103,
-    "cle_interne": "star_obs",
-    "description": "observations d'étoiles en Astronome",
+    "cle_interne": "radio_msgs",
+    "description": "message reçus en Opérateur radio",
     "niveaux_feminin": "Niveau 1 : « Créatrice d'horoscopes du dimanche » (2 occurrences)  |  Niveau 2 : « Oracle des astres » (10 occurrences)  |  Niveau 3 : « Astrologue accomplie » (50 occurrences)  |  Niveau 4 : « Instigatrice du Big Bang » (100 occurrences)  |  Niveau 5 : « A star is born » (200 occurrences)",
     "niveaux_masculin": "Niveau 1 : « Créateur d'horoscopes du dimanche » (2 occurrences)  |  Niveau 2 : « Oracle des astres » (10 occurrences)  |  Niveau 3 : « Astrologue accompli » (50 occurrences)  |  Niveau 4 : « Instigateur du Big Bang » (100 occurrences)  |  Niveau 5 : « A star is born » (200 occurrences)",
-    "url": "assets/img/star_obs.png"
+    "url": "assets/img/radio_msgs.png"
   },
   {
     "achievement_id": 104,
